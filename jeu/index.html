@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Zombie Riposte</title><meta name="robots" content="noindex"><link rel="icon" href="../site/icone_192.png"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#1b1440"><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="toile"></canvas><div id="flot"></div><div id="noms"></div>
+<div id="hud" hidden><div id="haut"><div id="coeurs"></div><div id="vagues"></div><button id="bp" aria-label="Pause"><i></i><i></i></button></div><div id="boss" hidden><span>Le Ramasseur</span><div id="pips"></div></div><div id="arme" hidden></div><div id="msg"></div><div id="mates" hidden></div><div id="signes" hidden><div hidden></div><button aria-label="Faire signe à l’équipe"><svg viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-7l-6 5v-5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg></button></div><button id="jet" aria-label="Lancer"><img alt=""><b>Lancer</b><kbd>Espace</kbd></button><button id="sou" hidden aria-label="Appeler le soutien"><img alt=""><kbd>E</kbd></button><div id="astuce" hidden></div></div>
+<div id="manche" hidden><i></i></div>
+<section class="ecran voile" id="titre" hidden><div class="in"></div></section>
+<section class="ecran voile" id="fin" hidden><div class="in"></div></section>
+<section class="ecran voile" id="choix" hidden><div class="in"></div></section>
+<section class="ecran voile" id="pause" hidden><div class="in"><h2>Pause</h2><p id="pno" hidden>La partie continue pour ton équipe.</p><div class="bts"><button class="b2" id="pre">Recommencer</button><button class="b1" id="prep">Reprendre</button></div><button class="lien" id="pca">Retour au menu</button></div></section>
+<div id="charge"><img id="lg" src="logo.webp" alt=""><h1>Zombie Riposte</h1><div id="barre"><i></i></div><p>Nora arrive…</p></div>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script><script type="module" src="jeu.js"></script></body></html>
